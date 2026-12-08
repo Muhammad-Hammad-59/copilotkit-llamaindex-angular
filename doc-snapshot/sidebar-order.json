@@ -1,0 +1,625 @@
+{
+ "root": "angular/llamaindex",
+ "savedAt": "2026-12-08",
+ "pages": [
+  {
+   "url": "/angular/llamaindex",
+   "name": "Quickstart",
+   "group": []
+  },
+  {
+   "url": "/angular/llamaindex/build-with-agents",
+   "name": "Build with agents",
+   "group": []
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/overview",
+   "name": "Intelligence",
+   "group": []
+  },
+  {
+   "url": "/angular/llamaindex/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/custom-look-and-feel/css",
+   "name": "CSS Customization",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/custom-look-and-feel/slots",
+   "name": "Slots (Subcomponents)",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/custom-look-and-feel/headless-ui",
+   "name": "Headless UI",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/voice",
+   "name": "Voice",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": [
+    "Basics",
+    "Threads"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/headless-threads",
+   "name": "Headless Threads",
+   "group": [
+    "Basics",
+    "Threads"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/frontend-tools",
+   "name": "Frontend Tools",
+   "group": [
+    "Basics"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui",
+   "name": "Overview",
+   "group": [
+    "Generative UI"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui/a2ui",
+   "name": "A2UI",
+   "group": [
+    "Generative UI",
+    "Declarative"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": [
+    "Generative UI",
+    "Open-ended"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/generative-ui/open-generative-ui",
+   "name": "Open Generative UI",
+   "group": [
+    "Generative UI",
+    "Open-ended"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/shared-state",
+   "name": "Shared State",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/webmcp",
+   "name": "WebMCP",
+   "group": [
+    "Interactivity"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/shared-state/workflow-execution",
+   "name": "State Inputs and Outputs",
+   "group": [
+    "Agent capabilities",
+    "LlamaIndex",
+    "Shared State"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/multi-agent-flows",
+   "name": "Multi-Agent Flows",
+   "group": [
+    "Agent capabilities",
+    "LlamaIndex"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": [
+    "Agent capabilities"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/quickstart",
+   "name": "Quickstart",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/intelligence-platform",
+   "name": "Architecture",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/plans",
+   "name": "Plans",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/AG-UI-Streams",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/bring-your-own-thread-system",
+   "name": "Bring your own thread system",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/server-side-runs",
+   "name": "Server-side runs",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/threads-import",
+   "name": "Add to Existing Threads",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/threads-explained",
+   "name": "Streams & Framework Threads",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/learning",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/learned-skills",
+   "name": "Skill delivery",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/memories",
+   "name": "User Memories",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/trajectories",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/captured-data",
+   "name": "Captured data",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/trajectories-reference",
+   "name": "API reference",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/standalone-collector",
+   "name": "Standalone collector",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/analytics",
+   "name": "Product Analytics",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/channels",
+   "name": "Channels",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/managed-intelligence-platform",
+   "name": "Cloud-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/self-hosting",
+   "name": "Self-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/self-hosting-ecs",
+   "name": "AWS ECS/Fargate",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/intelligence/self-hosting-local",
+   "name": "Local evaluation",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/copilot-runtime",
+   "name": "Copilot Runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/runtime-endpoints",
+   "name": "Runtime HTTP endpoints",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/custom-agent",
+   "name": "Use any model router",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/custom-ag-ui-agent",
+   "name": "Write your own AG-UI agent",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/agent-runner",
+   "name": "AgentRunner and persistence",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/message-history",
+   "name": "Message history",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/self-managed-agents",
+   "name": "Self-managed agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/backend/ag-ui",
+   "name": "Connect AG-UI agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/runtime-server-adapter",
+   "name": "Deploy to any runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/auth",
+   "name": "Authentication",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/deploy/agentcore",
+   "name": "AWS AgentCore",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/deploy/aws-lambda",
+   "name": "AWS Lambda",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/deploy/langsmith",
+   "name": "LangSmith Deployment",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/inspector",
+   "name": "Inspector",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/concepts/architecture",
+   "name": "Architecture",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/concepts/generative-ui-overview",
+   "name": "Generative UI",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/concepts/oss-vs-enterprise",
+   "name": "Open source vs Intelligence",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/agentic-protocols",
+   "name": "Agentic Protocols",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/agentic-protocols/ag-ui",
+   "name": "AG-UI",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/agentic-protocols/ag-ui-middleware",
+   "name": "AG-UI Middleware",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/agentic-protocols/mcp",
+   "name": "MCP",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/agentic-protocols/a2a",
+   "name": "A2A",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/contributing/code-contributions",
+   "name": "Code Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/contributing/docs-contributions",
+   "name": "Documentation Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/troubleshooting",
+   "name": "Troubleshooting Angular apps",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/troubleshooting/common-issues",
+   "name": "Common Copilot Issues",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/troubleshooting/debug-mode",
+   "name": "Debug Mode",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/troubleshooting/event-inspector",
+   "name": "AG-UI Event Inspector",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/telemetry",
+   "name": "Open-source telemetry",
+   "group": [
+    "Other"
+   ]
+  },
+  {
+   "url": "/angular/llamaindex/community-frameworks",
+   "name": "Community frameworks",
+   "group": [
+    "Other"
+   ]
+  }
+ ]
+}

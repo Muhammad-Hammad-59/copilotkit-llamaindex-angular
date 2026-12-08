@@ -1,0 +1,57 @@
+{
+ "root": "angular/llamaindex",
+ "savedAt": "2026-12-08",
+ "pages": {
+  "/angular/llamaindex/generative-ui": [],
+  "/angular/llamaindex/multi-agent/subagents": [
+   "/angular/llamaindex/shared-state",
+   "/angular/llamaindex/shared-state/streaming"
+  ],
+  "/angular/llamaindex/frontend-tools": [],
+  "/angular/llamaindex": [
+   "/angular/llamaindex/backend/copilot-runtime",
+   "/angular/llamaindex/inspector",
+   "/angular/llamaindex/intelligence/overview"
+  ],
+  "/angular/llamaindex/build-with-agents": [],
+  "/angular/llamaindex/webmcp": [
+   "/angular/llamaindex/frontend-tools"
+  ],
+  "/angular/llamaindex/custom-look-and-feel/css": [],
+  "/angular/llamaindex/custom-look-and-feel/slots": [],
+  "/angular/llamaindex/custom-look-and-feel/headless-ui": [],
+  "/angular/llamaindex/community-frameworks": [],
+  "/angular/llamaindex/prebuilt-components": [],
+  "/angular/llamaindex/telemetry": [],
+  "/angular/llamaindex/voice": [
+   "/angular/llamaindex/voice"
+  ],
+  "/angular/llamaindex/multimodal-attachments": [],
+  "/angular/llamaindex/generative-ui/tool-based": [],
+  "/angular/llamaindex/prebuilt-components/copilot-threads-drawer": [],
+  "/angular/llamaindex/headless-threads": [],
+  "/angular/llamaindex/generative-ui/tool-rendering": [],
+  "/angular/llamaindex/generative-ui/open-generative-ui": [],
+  "/angular/llamaindex/shared-state/agent-readonly": [],
+  "/angular/llamaindex/shared-state": [],
+  "/angular/llamaindex/generative-ui/mcp-apps": [],
+  "/angular/llamaindex/generative-ui/a2ui": [],
+  "/angular/llamaindex/human-in-the-loop": [],
+  "/angular/llamaindex/multi-agent-flows": [],
+  "/angular/llamaindex/inspector": [
+   "/angular/llamaindex/troubleshooting/event-inspector"
+  ],
+  "/angular/llamaindex/shared-state/workflow-execution": [],
+  "/angular/llamaindex/auth": [
+   "/angular/llamaindex/backend/copilot-runtime",
+   "/angular/llamaindex/backend/runtime-endpoints",
+   "/angular/llamaindex/runtime-server-adapter"
+  ],
+  "/angular/llamaindex/runtime-server-adapter": [
+   "/angular/llamaindex/intelligence/quickstart"
+  ],
+  "/angular/llamaindex/vs-code-extension": [
+   "/angular/llamaindex/troubleshooting/event-inspector"
+  ]
+ }
+}

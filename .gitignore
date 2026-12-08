@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.env
+*.env.txt
+# deps / builds
+node_modules/
+.angular/
+dist/
+tmp/
+out-tsc/
+.venv/
+__pycache__/
+*.pyc
+# recordings and scratch (clips live in CI artifacts and 3-output/<date>/deliver/, not git)
+*.webm
+*.mp4
+autorecorder/videos/
+autorecorder/test-results/
+logs/
+*.log
+runs/
+# generated after install by autorecorder/scripts/write-versions.mjs
+frontend/VERSIONS.md
+.DS_Store
+Thumbs.db
+out/

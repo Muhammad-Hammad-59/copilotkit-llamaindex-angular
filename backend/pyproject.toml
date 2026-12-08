@@ -1,0 +1,12 @@
+[project]
+name = "llamaindex-agent"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+# Doc (LlamaIndex quickstart): uv add llama-index llama-index-llms-openai-like llama-index-protocols-ag-ui fastapi uvicorn
+dependencies = [
+    "llama-index",
+    "llama-index-llms-openai-like",
+    "llama-index-protocols-ag-ui",
+    "fastapi",
+    "uvicorn",
+]
