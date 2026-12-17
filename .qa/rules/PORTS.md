@@ -237,3 +237,11 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 4401 | ng serve for frontend-headless/ (Headless UI page only) |
 |  | 8640 | Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount |
 |  | 8641 | LlamaIndex agent server (backend/agent_server.py; doc: 8000): /default (quickstart main.py), /state-io, /subagents |
+| copilotkit-llamaindex-react (`llamaindex/react`) | 3400 | frontend (Next.js; Copilot Runtime at /api/copilotkit) |
+|  | 8650 | quickstart agent (backend/main.py; doc: 8000) |
+|  | 8651 | showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL) |
+|  | 8652 | page agents from the guide pages' own snippets (backend/pages: /frontend-tools, /state-io, /shared-state, /tool-rendering) |
+| copilotkit-llamaindex-vue (`llamaindex/vue`) | 5660 | frontend (Vite; doc: 5173) |
+|  | 8660 | runtime (my-copilot-app/server.llamaindex.ts; doc: 8200), one runtime per path prefix |
+|  | 8661 | LlamaIndex agent server (backend/agent_server.py; doc: 8000): /default (quickstart main.py), /tool-rendering, /hitl, /state-io, /shared-state, /subagents, each `/run` |
+|  | 8665 | the Vue quickstart's own server.ts (quickstart route only; doc: 8200) |
