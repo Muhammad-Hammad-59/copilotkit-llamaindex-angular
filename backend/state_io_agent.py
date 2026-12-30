@@ -1,5 +1,5 @@
 # doc: State Inputs and Outputs (docs.copilotkit.ai/angular/llamaindex/shared-state/workflow-execution),
-# "Organize state by purpose" agent.py, verbatim. Served by agent_server.py at /state-io (port 8641),
+# "Organize state by purpose" agent.py, verbatim. Served by agent_server.py at /state-io (port 8781),
 # registered in the runtime as `my_agent` (the name the page's Angular component injects).
 from typing import Annotated, List
 from fastapi import FastAPI
@@ -95,4 +95,4 @@ async def health_check():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="localhost", port=8641)  # CHANGED: port 8641 (doc: 8000; QA-RULES §4)
+    uvicorn.run(app, host="localhost", port=8781)  # CHANGED: port 8781 (doc: 8000; QA-RULES §4)

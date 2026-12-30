@@ -14,7 +14,7 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     // quickstart : connect to copilot runtime start
     provideCopilotKit({
-      runtimeUrl: 'http://localhost:8640/api/copilotkit', // HARNESS: doc says :8200, runtime runs on 8640 (workspace port plan)
+      runtimeUrl: 'http://localhost:8780/api/copilotkit', // HARNESS: doc says :8200, runtime runs on 8780 (workspace port plan)
     }),
     // quickstart : connect to copilot runtime end
   ],

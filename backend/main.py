@@ -1,7 +1,7 @@
 # doc: LlamaIndex quickstart (docs.copilotkit.ai/llamaindex/quickstart, "Expose your agent via AG-UI"),
 # main.py verbatim. The Angular quickstart shows no LlamaIndex agent: its "Connect the selected agent
 # backend" step is a callout to the Copilot Runtime guide (FINDINGS.md minor note), so the harness takes
-# the agent from the framework's own quickstart. Served by agent_server.py at /default (port 8641).
+# the agent from the framework's own quickstart. Served by agent_server.py at /default (port 8781).
 from fastapi import FastAPI
 from llama_index.llms.openai_like import OpenAILike
 from llama_index.protocols.ag_ui.router import get_ag_ui_workflow_router
@@ -38,4 +38,4 @@ async def health_check():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="localhost", port=8641)  # CHANGED: port 8641 (doc: 8000; QA-RULES §4)
+    uvicorn.run(app, host="localhost", port=8781)  # CHANGED: port 8781 (doc: 8000; QA-RULES §4)

@@ -74,7 +74,7 @@ export class BackendHealth {
   protected readonly probes = signal<Probe[]>([
     {
       label: 'Copilot Runtime',
-      url: 'http://localhost:8640/api/copilotkit/info',
+      url: 'http://localhost:8780/api/copilotkit/info',
       hint: 'Start it with: npm run runtime',
       ok: null,
       detail: '',
@@ -83,7 +83,7 @@ export class BackendHealth {
       // The AG-UI endpoints are POST-only; FastAPI's generated schema is the
       // reachability signal that the agent server (backend/agent_server.py) is up.
       label: 'Agent server',
-      url: 'http://localhost:8641/openapi.json',
+      url: 'http://localhost:8781/openapi.json',
       hint: 'Start it with: bash start-all.sh',
       ok: null,
       detail: '',

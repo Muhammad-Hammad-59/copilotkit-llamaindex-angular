@@ -35,13 +35,13 @@ import { DOC_SYNC_DATE, NAV } from '../lib/nav-config';
           class="overflow-x-auto rounded-lg bg-slate-900 p-4 text-xs leading-relaxed text-slate-100"
         ><code>Browser (Angular 22, ng serve on localhost:4400)
   &#124;  &#64;copilotkit/angular — provideCopilotKit, copilot-chat, signal APIs
-  &#124;  POST http://localhost:8640/api/copilotkit
+  &#124;  POST http://localhost:8780/api/copilotkit
   v
-Copilot Runtime  ·  localhost:8640        &#8592; Node, frontend/server.ts
+Copilot Runtime  ·  localhost:8780        &#8592; Node, frontend/server.ts
   &#124;  agents: &#123; default, support, ... &#125; &#8594; new LlamaIndexAgent(&#123; url new HttpAgent(&#123; url &#125;)#125;)
-  &#124;  POST http://localhost:8641/&lt;agent&gt;  &#8592; AG-UI over SSE
+  &#124;  POST http://localhost:8781/&lt;agent&gt;  &#8592; AG-UI over SSE
   v
-LlamaIndex  ·  localhost:8641   &#8592; Python / FastAPI, backend/agent_server.py
+LlamaIndex  ·  localhost:8781   &#8592; Python / FastAPI, backend/agent_server.py
   v
 OpenAI</code></pre>
 

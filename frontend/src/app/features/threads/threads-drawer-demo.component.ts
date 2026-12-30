@@ -14,6 +14,6 @@ import { ConversationsComponent } from './conversations.component';
 export class ThreadsDrawerDemoComponent {
   constructor() {
     // HARNESS: the page never says threads need a CopilotKit Intelligence runtime; frontend/server.ts serves one under /threads.
-    inject(CopilotKit).updateRuntime({ runtimeUrl: 'http://localhost:8640/threads/api/copilotkit' });
+    inject(CopilotKit).updateRuntime({ runtimeUrl: 'http://localhost:8780/threads/api/copilotkit' });
   }
 }

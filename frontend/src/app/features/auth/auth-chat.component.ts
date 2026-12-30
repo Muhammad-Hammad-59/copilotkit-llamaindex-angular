@@ -8,7 +8,7 @@
  * server's `verifySession()`. This demo starts signed out, so requests reach
  * the guide's `onRequest` hook without a token (401), and the "Sign in" button sets the
  * Showcase's own `demo-token-123` (the guide's DEMO_AUTH_HEADERS). The chat talks to the runtime
- * mount that runs that hook (frontend/auth-runtime.ts, under /auth on 8640).
+ * mount that runs that hook (frontend/auth-runtime.ts, under /auth on 8780).
  */
 import { Component, inject, signal } from "@angular/core";
 import { CopilotChat, CopilotKit } from "@copilotkit/angular";
@@ -36,7 +36,7 @@ export class AuthChatComponent {
   protected readonly sessionToken = signal<string | null>(null); // HARNESS: the guide's session
 
   constructor() {
-    this.copilotKit.updateRuntime({ runtimeUrl: "http://localhost:8640/auth/api/copilotkit" }); // HARNESS: auth-hook runtime mount
+    this.copilotKit.updateRuntime({ runtimeUrl: "http://localhost:8780/auth/api/copilotkit" }); // HARNESS: auth-hook runtime mount
     this.apply();
   }
 

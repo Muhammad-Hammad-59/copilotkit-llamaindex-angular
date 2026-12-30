@@ -1,6 +1,6 @@
-# ADDED: one FastAPI process for every LlamaIndex agent the harness runs (port 8641; the docs use 8000
+# ADDED: one FastAPI process for every LlamaIndex agent the harness runs (port 8781; the docs use 8000
 # for each). Each doc agent is a `get_ag_ui_workflow_router` router; it is mounted here under its own
-# prefix, so the runtime reaches it at http://localhost:8641/<prefix>/run (LlamaIndexAgent url).
+# prefix, so the runtime reaches it at http://localhost:8781/<prefix>/run (LlamaIndexAgent url).
 #   /default   main.py: the LlamaIndex quickstart agent (the Angular quickstart shows none)
 #   /state-io  state_io_agent.py: State Inputs and Outputs page, agent.py verbatim
 #   /subagents showcase/agents/subagents_agent.py: Sub-agents page (showcase source, verbatim)
@@ -30,4 +30,4 @@ async def health() -> dict[str, str]:
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8641")))  # CHANGED: doc 8000
+    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8781")))  # CHANGED: doc 8000

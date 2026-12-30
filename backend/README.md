@@ -1,8 +1,8 @@
 # Backend: LlamaIndex over AG-UI
 
-The agent server of the harness: `agent_server.py` (FastAPI, port 8641; the docs use 8000) mounts one
+The agent server of the harness: `agent_server.py` (FastAPI, port 8781; the docs use 8000) mounts one
 LlamaIndex AG-UI workflow router (`get_ag_ui_workflow_router`) per agent under its own prefix. The runtime
-(`frontend/server.ts`) reaches each one with a `LlamaIndexAgent` at `http://localhost:8641/<prefix>/run`.
+(`frontend/server.ts`) reaches each one with a `LlamaIndexAgent` at `http://localhost:8781/<prefix>/run`.
 
 | File | What |
 |---|---|

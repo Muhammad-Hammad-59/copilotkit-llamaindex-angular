@@ -5,8 +5,8 @@ QA harness for https://docs.copilotkit.ai/angular/llamaindex. Every reachable do
 ## Layout
 
 ```
-backend/            LlamaIndex agent server over AG-UI (FastAPI, 8641): agent_server.py, main.py, state_io_agent.py, showcase/
-frontend/           Angular 22 app (ng serve, 4400), one route per doc page; Copilot Runtime frontend/server.ts (8640)
+backend/            LlamaIndex agent server over AG-UI (FastAPI, 8781): agent_server.py, main.py, state_io_agent.py, showcase/
+frontend/           Angular 22 app (ng serve, 4400), one route per doc page; Copilot Runtime frontend/server.ts (8780)
 frontend/doc-verbatim/  doc snippets kept as published that don't compile, outside src/ so the other pages build
 frontend-headless/  the Headless UI page alone (ng serve, 4401): its code can fail to compile (TS2739)
 autorecorder/       clip recorder (config/pages.config.ts, actions/); films only ✅ pages

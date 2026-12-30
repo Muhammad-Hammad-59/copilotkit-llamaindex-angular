@@ -4,8 +4,8 @@
  * Shape: the Node listener from @copilotkit/runtime/v2/node (standalone Angular quickstart). Agents are
  * `LlamaIndexAgent`s from @ag-ui/llamaindex, as the LlamaIndex quickstart's runtime route registers them
  * (`new LlamaIndexAgent({ url: "http://localhost:8000/run" })`); agent_server.py mounts each LlamaIndex
- * router under its own prefix, so each url is http://localhost:8641/<prefix>/run.
- * Ports: runtime 8640 (doc: 8200), agent 8641 (doc: 8000). Override with PORT / AGENT_URL.
+ * router under its own prefix, so each url is http://localhost:8781/<prefix>/run.
+ * Ports: runtime 8780 (doc: 8200), agent 8781 (doc: 8000). Override with PORT / AGENT_URL.
  * `support` resolves to the same agent so doc snippets with agentId="support" run verbatim.
  */
 // quickstart : copilot runtime
@@ -17,7 +17,7 @@ import { authApp } from "./auth-runtime"; // CHANGED: Authentication guide hook,
 import { createTranscriptionService } from "./lib/transcription-service"; // CHANGED: doc path src/lib/transcription-service.ts (generic /voice page); kept outside the Angular src tree
 
 const agentUrl =
-  process.env["AGENT_URL"] ?? "http://localhost:8641/default/run"; // CHANGED: LlamaIndex quickstart agent (backend/main.py), port 8641 (doc: 8000)
+  process.env["AGENT_URL"] ?? "http://localhost:8781/default/run"; // CHANGED: LlamaIndex quickstart agent (backend/main.py), port 8781 (doc: 8000)
 
 // quickstart : copilot runtime start
 const runtime = new CopilotRuntime({
@@ -28,9 +28,9 @@ const runtime = new CopilotRuntime({
     support: new LlamaIndexAgent({ url: agentUrl }),
     // CHANGED: State Inputs and Outputs page agent (backend/state_io_agent.py, mounted at /state-io).
     // The page's component injects "my_agent" ("my_agent from the quickstart": the React quickstart's key).
-    my_agent: new LlamaIndexAgent({ url: "http://localhost:8641/state-io/run" }),
+    my_agent: new LlamaIndexAgent({ url: "http://localhost:8781/state-io/run" }),
     // CHANGED: Sub-agents page agent (backend/showcase/agents/subagents_agent.py, mounted at /subagents).
-    subagents: new LlamaIndexAgent({ url: "http://localhost:8641/subagents/run" }),
+    subagents: new LlamaIndexAgent({ url: "http://localhost:8781/subagents/run" }),
   },
   // a2ui : enable a2ui middleware start
   a2ui: {},
@@ -38,7 +38,7 @@ const runtime = new CopilotRuntime({
 });
 // quickstart : copilot runtime end
 
-const port = Number(process.env["PORT"] ?? 8640); // CHANGED: runtime port 8640 (doc uses 8200; harness port)
+const port = Number(process.env["PORT"] ?? 8780); // CHANGED: runtime port 8780 (doc uses 8200; harness port)
 
 // quickstart : create copilot node listener start
 const copilotListener = createCopilotNodeListener({
